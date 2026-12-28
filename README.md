@@ -5,14 +5,14 @@
 </p>
 
 <p align="center">
-  **Aplicação mobile para gerenciamento e acompanhamento de rotinas de medicação por profissionais da saúde.**
+  <strong>Aplicação mobile para gerenciamento e acompanhamento de rotinas de medicação por profissionais da saúde.</strong>
 </p>
 
 <p align="center">
-  ![Expo](https://img.shields.io/badge/Expo-SDK%2057-000020?logo=expo)
-  ![React Native](https://img.shields.io/badge/React%20Native-0.86-61DAFB?logo=react)
-  ![TypeScript](https://img.shields.io/badge/TypeScript-6.0-3178C6?logo=typescript)
-  ![SQLite](https://img.shields.io/badge/Database-SQLite-003B57?logo=sqlite)
+  <img src="https://img.shields.io/badge/Expo-SDK%2057-000020?logo=expo" alt="Expo SDK 57" />
+  <img src="https://img.shields.io/badge/React%20Native-0.86-61DAFB?logo=react" alt="React Native 0.86" />
+  <img src="https://img.shields.io/badge/TypeScript-6.0-3178C6?logo=typescript" alt="TypeScript 6.0" />
+  <img src="https://img.shields.io/badge/Database-SQLite-003B57?logo=sqlite" alt="SQLite" />
 </p>
 
 ---
